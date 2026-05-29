@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "gorgias": {
+      "command": "gorgias-mcp",
+      "env": {
+        "GORGIAS_DOMAIN": "your-store-subdomain",
+        "GORGIAS_EMAIL": "your-gorgias-user-email",
+        "GORGIAS_API_KEY": "your-gorgias-api-key",
+        "GORGIAS_ALLOW_OUTBOUND_REPLIES": "false"
+      }
+    }
+  }
+}
